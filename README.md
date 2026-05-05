@@ -43,6 +43,13 @@ python -m src.main https://example.com \
 - `src/agent/core.py` coordinates the agent runtime and validates inputs.
 - `src/main.py` provides CLI entrypoint that references this README for usage.
 
+## Folder Documentation
+
+Detailed documentation for individual packages can be found in their respective folders:
+- [`src/agent/README.md`](src/agent/README.md): Core agent runtime and browser lifecycle.
+- [`src/actions/README.md`](src/actions/README.md): Specific browser actions and interactions.
+- [`src/utils/README.md`](src/utils/README.md): General utilities and logging.
+
 ## Testing
 
 ```bash
